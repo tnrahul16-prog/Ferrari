@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ferrari-bg: #080808;
+  --color-ferrari-text: rgba(255, 255, 255, 0.9);
+  --color-ferrari-muted: rgba(255, 255, 255, 0.7);
+}
+
+:root {
+  --background: #080808;
+  --foreground: #ffffff;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  margin: 0;
+  padding: 0;
+  overscroll-behavior: none;
+}
+
+/* Preloader styling */
+.progress-bar-container {
+  width: 200px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.progress-bar {
+  height: 100%;
+  background: #fff;
+  transition: width 0.1s linear;
+}
+
+/* Custom Scrollbar for a premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
